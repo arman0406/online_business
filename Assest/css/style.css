@@ -1,0 +1,13 @@
+
+
+
+.according_section .image_zomm {
+    overflow: hidden;
+}
+
+.according_section .image_zomm img{
+ transition: 0.4s;
+}
+.according_section .image_zomm img:hover{
+   transform: scale(1.2);
+}

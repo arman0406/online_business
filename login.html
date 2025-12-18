@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commarce</title>
+    <link rel="stylesheet" href="Vendor/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Assest/css/style.css">
+</head>
+<body>
+   
+   <header>
+ <!-- nav bar start -->
+<section class="Nav_bar_section">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="Assest/img/loog.jpg" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Product.html">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Product_details.html">Product-Detals</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Signup.html">Signup</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="login.html">Login</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            More
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">My Account</a></li>
+            <li><a class="dropdown-item" href="#">Wishlist</a></li>
+            <li><a class="dropdown-item" href="login.html">login</a></li>
+            <li><a class="dropdown-item" href="Signup.html">Register</a></li>
+           
+            
+          </ul>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-1" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+        
+      </form>
+      <button class="btn btn-outline-success mx-1"> Add To cart</button>
+    </div>
+  </div>
+</nav>
+</section>
+<!-- nav bar end -->
+
+
+
+
+</header>
+
+
+   <main>
+<section class="signup_section">
+    <div class="container">
+        <h3 class="text-center pt-5">log in Information</h3>
+ <div class="row">
+    <div class="col-lg-6 mx-auto">
+               <form>
+  
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">user name</label>
+    <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+   
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+
+
+  <button type="submit" class="btn btn-primary" onclick="alert(Success)">Submit</button>
+</form>
+    </div>
+ </div>
+    </div>
+</section>
+
+   </main>
+
+
+   <footer class="pt-5">
+ <div class="footer bg-black text-white p-2 text-center">
+    <p> Copyright &copy; Developoed by <a class="text-white link-offset-2 link-underline link-underline-opacity-0" href="https://getbootstrap.com/" target="_blank">Arman Ahmad</a></p>
+ </div>
+ <p class="text-center bg-black text-white  p-2" id="datetime"></p>
+
+   </footer>
+   
+
+
+
+
+
+
+
+<script src="Assest/js/script.js"></script>
+<script src="Vendor/bootstrap-5.3.8-dist/js/bootstrap.bundle.js"></script>
+</body>
+</html>
